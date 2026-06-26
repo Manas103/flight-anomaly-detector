@@ -1,0 +1,10 @@
+data/flights.csv
+data/scored_flights.csv
+data/lstm_daily_scores.csv
+models/*.pt
+models/*.pkl
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
